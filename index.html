@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AutoPremium - Agencia de Vehículos Seminuevos</title>
+    <meta name="description" content="AutoPremium: vehículos seminuevos de calidad, servicios de mantenimiento y calculadora de financiamiento.">
+    <link rel="stylesheet" href="PF.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="encabezado" role="banner">
+        <div class="contenedor-navegacion">
+            <a href="index.html" class="logo">Auto<span>Premium</span></a>
+
+            <nav role="navigation" aria-label="Menú principal">
+                <ul class="menu-navegacion">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="vehiculos.html">Catálogo</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="financiamiento.html">Financiamiento</a></li>
+                    <li><a href="clientes.html">Clientes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" aria-labelledby="hero-titulo">
+            <div class="contenido-hero">
+                <h1 id="hero-titulo">Encuentra Tu Vehículo Seminuevo Ideal</h1>
+                <p>Calidad premium, precios competitivos y el mejor servicio en automóviles seminuevos.</p>
+                <a href="#catalogo" class="boton">Ver Catálogo</a>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="seccion-busqueda" aria-labelledby="busqueda-titulo">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <h2 id="busqueda-titulo">Encuentra Tu Vehículo</h2>
+                    <p>Busca entre nuestra amplia selección de vehículos seminuevos</p>
+                </div>
+
+                <form class="formulario-busqueda" method="GET" action="#" aria-label="Formulario de búsqueda de vehículos">
+                    <div class="cuadricula-formulario">
+                        <div class="grupo-formulario">
+                            <label for="marca">Marca</label>
+                            <select id="marca" name="marca">
+                                <option value="">Todas las marcas</option>
+                                <option value="Toyota">Toyota</option>
+                                <option value="Honda">Honda</option>
+                                <option value="Ford">Ford</option>
+                                <option value="Chevrolet">Chevrolet</option>
+                                <option value="Nissan">Nissan</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="modelo">Modelo</label>
+                            <input type="text" id="modelo" name="modelo" placeholder="Ej: Civic, Corolla" />
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="anio">Año</label>
+                            <select id="anio" name="anio">
+                                <option value="">Todos los años</option>
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+                                <option value="2022">2022</option>
+                                <option value="2021">2021</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="tipo">Tipo</label>
+                            <select id="tipo" name="tipo">
+                                <option value="">Todos los tipos</option>
+                                <option value="SUV">SUV</option>
+                                <option value="Sedán">Sedán</option>
+                                <option value="Pickup">Pickup</option>
+                                <option value="Hatchback">Hatchback</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="boton-busqueda">Buscar Vehículos</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Vehicles Section -->
+        <section id="catalogo" class="seccion-vehiculos" aria-labelledby="catalogo-titulo">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <h2 id="catalogo-titulo">Vehículos Destacados</h2>
+                    <p>Descubre nuestra selección de vehículos seminuevos en excelente estado</p>
+                </div>
+
+                <div class="cuadricula-vehiculos">
+                    <!-- Vehículo 1 -->
+                    <article class="tarjeta-vehiculo" aria-labelledby="veh1-titulo">
+                        <div class="imagen-vehiculo1" role="img" aria-label="Imagen de Toyota Corolla 2022">
+                            Corolla 2022
+                        </div>
+                        <div class="info-vehiculo">
+                            <h3 id="veh1-titulo" class="titulo-vehiculo">Toyota Corolla</h3>
+                            <div class="detalles-vehiculo">
+                                <p>Año: 2022</p>
+                                <p>Tipo: Sedán</p>
+                                <p>Color: Blanco</p>
+                            </div>
+                            <div class="precio-vehiculo">$250,000</div>
+                            <a href="ver_vehiculo.html?id=1" class="boton">Ver Detalles</a>
+                        </div>
+                    </article>
+
+                    <!-- Vehículo 2 -->
+                    <article class="tarjeta-vehiculo" aria-labelledby="veh2-titulo">
+                        <div class="imagen-vehiculo2" role="img" aria-label="Imagen de Honda Civic 2021">
+                            Civic 2021
+                        </div>
+                        <div class="info-vehiculo">
+                            <h3 id="veh2-titulo" class="titulo-vehiculo">Honda Civic</h3>
+                            <div class="detalles-vehiculo">
+                                <p>Año: 2021</p>
+                                <p>Tipo: Sedán</p>
+                                <p>Color: Gris</p>
+                            </div>
+                            <div class="precio-vehiculo">$230,000</div>
+                            <a href="ver_vehiculo.html?id=2" class="boton">Ver Detalles</a>
+                        </div>
+                    </article>
+
+                    <!-- Vehículo 3 -->
+                    <article class="tarjeta-vehiculo" aria-labelledby="veh3-titulo">
+                        <div class="imagen-vehiculo3" role="img" aria-label="Imagen de Ford EcoSport 2023">
+                            EcoSport 2023
+                        </div>
+                        <div class="info-vehiculo">
+                            <h3 id="veh3-titulo" class="titulo-vehiculo">Ford EcoSport</h3>
+                            <div class="detalles-vehiculo">
+                                <p>Año: 2023</p>
+                                <p>Tipo: SUV</p>
+                                <p>Color: Azul</p>
+                            </div>
+                            <div class="precio-vehiculo">$320,000</div>
+                            <a href="ver_vehiculo.html?id=3" class="boton">Ver Detalles</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="vehiculos.html" class="boton boton-secundario">Ver Todos los Vehículos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="seccion-servicios" aria-labelledby="servicios-titulo">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <h2 id="servicios-titulo">Nuestros Servicios</h2>
+                    <p>Mantenimiento y reparación profesional para tu vehículo</p>
+                </div>
+
+                <div class="cuadricula-servicios">
+                    <article class="tarjeta-servicio" aria-labelledby="s1-titulo">
+                        <div class="icono-servicio" aria-hidden="true">🔧</div>
+                        <h3 id="s1-titulo" class="titulo-servicio">Cambio de Aceite</h3>
+                        <div class="precio-servicio">$450.00</div>
+                        <p>Tiempo: 1 Hora</p>
+                    </article>
+
+                    <article class="tarjeta-servicio" aria-labelledby="s2-titulo">
+                        <div class="icono-servicio" aria-hidden="true">🔧</div>
+                        <h3 id="s2-titulo" class="titulo-servicio">Alineación y Balanceo</h3>
+                        <div class="precio-servicio">$600.00</div>
+                        <p>Tiempo: 1.5 Horas</p>
+                    </article>
+
+                    <article class="tarjeta-servicio" aria-labelledby="s3-titulo">
+                        <div class="icono-servicio" aria-hidden="true">🔧</div>
+                        <h3 id="s3-titulo" class="titulo-servicio">Servicio General</h3>
+                        <div class="precio-servicio">$1,200.00</div>
+                        <p>Tiempo: 3 Horas</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pie-pagina" id="contacto" role="contentinfo">
+        <div class="contenedor">
+            <div class="contenido-pie">
+                <div class="seccion-pie">
+                    <h3>AutoPremium</h3>
+                    <p>Tu agencia de confianza para vehículos seminuevos de calidad. Ofrecemos las mejores marcas y el servicio más profesional.</p>
+                </div>
+
+                <div class="seccion-pie">
+                    <h3>Contacto</h3>
+                    <p>Av. Principal #123, Ciudad</p>
+                    <p>(555) 123-4567</p>
+                    <p>info@autopremium.com</p>
+                    <p>Lun-Vie: 9:00 - 18:00</p>
+                </div>
+
+                <div class="seccion-pie">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="vehiculos.html">Catálogo</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="financiamiento.html">Financiamiento</a>
+                    <a href="clientes.html">Clientes</a>
+                </div>
+
+                <div class="seccion-pie">
+                    <h3>Contáctanos</h3>
+                    <form class="formulario-contacto" action="#" method="post">
+                        <input type="text" placeholder="Nombre" name="nombre" required>
+                        <input type="email" placeholder="Email" name="email" required>
+                        <textarea placeholder="Mensaje" name="mensaje" required></textarea>
+                        <button type="submit" class="boton">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="pie-inferior">
+                <p>&copy; 2024 AutoPremium. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
